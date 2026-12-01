@@ -1,17 +1,14 @@
 # NexusPoint
 
-NexusPoint is a quick daily prediction-market puzzle. A player ranks five sourced historical headlines from the biggest rise in a selected contract's odds to the biggest fall, reveals a tie-aware score, and can share a spoiler-free result. Compact study details and sources remain available after the game.
+Can you tell which headline moved the odds most? NexusPoint gives you five real headlines to rank by how a prediction market reacted. After you submit, you can see the measured changes, read the sources, and share your score without spoiling the puzzle.
 
-Eleven reproducible study versions are registered. Six distinct editions are approved and scheduled for September 7–12, 2026: Biden, TikTok, Eagles, Oscars, Bitcoin and Canada, releasing daily at 05:00 UTC. Public numbering starts at #001 on September 7; prelaunch testing is excluded.
+[Play NexusPoint](https://nexuspoint.lol/)
 
-- `/` — the five-card NexusPoint daily game, launching with “24 days that ended Biden’s campaign.”
-Full study pages and the `/studies` index are retired. All `/studies/*` URLs return to the daily game. Results retain compact Scoring rules, Study, and Stats dialogs; original sources and market data remain accessible there.
-
-No live market API or credentials are required at runtime.
+Each puzzle uses a frozen set of headlines and historical market prices. The game runs without live market data or credentials.
 
 ## Hosting
 
-Cloudflare deployment settings live in `wrangler.jsonc`. The connected GitHub integration publishes `swacziarg/Forecaster` from `main`, using `npm run build:cloudflare` to test and build before `npm run deploy`. Other branches upload preview versions. See [Cloudflare hosting](docs/cloudflare-hosting.md) for connection settings and deployment verification.
+Cloudflare deployment settings live in `wrangler.jsonc`. The deployment is configured to publish from `main`, using `npm run build:cloudflare` to test and build before `npm run deploy`. Other branches upload preview versions. See [Cloudflare hosting](docs/cloudflare-hosting.md) for connection settings and deployment verification.
 
 ## Run and verify
 
